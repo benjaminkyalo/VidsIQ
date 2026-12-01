@@ -21,13 +21,28 @@ const enterLarge = '/enter-youtube-960.webp';
 const selectSmall = '/select-tool-480.webp';
 const selectLarge = '/select-tool-960.webp';
 export const Route = createFileRoute('/')({
- head: () => ({ meta: [
-  { title: 'Free YouTube Downloader – MP3 & MP4 Online + Monetization Checker | VidsIQ' },
-  { name: 'description', content: 'Free online YouTube downloader: convert YouTube to MP3 or MP4 (HD), check channel monetization, and watch without ads. Fast, free, no signup.' },
-  { property: 'og:title', content: 'Free YouTube Downloader – MP3 & MP4 Online + Monetization Checker | VidsIQ' },
-  { property: 'og:description', content: 'Free online YouTube downloader: convert YouTube to MP3 or MP4 (HD), check channel monetization, and watch without ads. Fast, free, no signup.' },
-  { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' },
- ] }), component: Index,
+ head: () => ({
+  meta: [
+   { title: 'Free YouTube Downloader – MP3 & MP4 Online + Monetization Checker | VidsIQ' },
+   { name: 'description', content: 'Free online YouTube downloader: convert YouTube to MP3 or MP4 (HD), check channel monetization, and watch without ads. Fast, free, no signup.' },
+   { property: 'og:title', content: 'Free YouTube Downloader – MP3 & MP4 Online + Monetization Checker | VidsIQ' },
+   { property: 'og:description', content: 'Free online YouTube downloader: convert YouTube to MP3 or MP4 (HD), check channel monetization, and watch without ads. Fast, free, no signup.' },
+   { property: 'og:url', content: '/' },
+   { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' },
+  ],
+  links: [{ rel: 'canonical', href: '/' }],
+  scripts: [{
+   type: 'application/ld+json',
+   children: JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'VidsIQ',
+    url: 'https://vidsiq.com/',
+    description: 'Free online YouTube creator tools: monetization checker, transcript generator, thumbnail downloader, SEO utilities, and permitted MP3/MP4 downloads.',
+    publisher: { '@type': 'Organization', name: 'VidsIQ', url: 'https://vidsiq.com/' },
+   }),
+  }],
+ }), component: Index,
 });
 const workflows = [
  ['Channel research','Compare public subscriber totals, upload dates, and lifetime views. Keep private analytics separate from public estimates.','Channel Viewer'],

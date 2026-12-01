@@ -6,4 +6,7 @@ import tags from '@/assets/blog-tags.jpg';
 import earn from '@/assets/blog-earn.jpg';
 import transcript from '@/assets/blog-transcript.jpg';
 
-export const blogImages: Record<string, string> = { monetized, rank, titles, tags, earn, transcript };
+export const blogImages: Record<string, string> = { monetized, rank, titles, tags, earn, transcript, research: '/youtube-search-trends-1088.webp' };
+export const blogImageSrcSets: Record<string, string> = {
+  research: '/youtube-search-trends-480.webp 480w, /youtube-search-trends-960.webp 960w, /youtube-search-trends-1088.webp 1088w',
+};
