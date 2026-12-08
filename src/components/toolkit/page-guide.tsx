@@ -1,4 +1,4 @@
-import { SiteLink as Link } from '@/components/toolkit/site-link';
+import { Link } from '@tanstack/react-router';
 import { ArrowUp, Check, ChevronDown, ExternalLink, X } from 'lucide-react';
 import type { PageGuideContent, PageGuideSection } from '@/lib/page-guides';
 
