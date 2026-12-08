@@ -4,7 +4,7 @@ import { toolSearchIdentity } from '@/lib/tool-seo';
 import type { Tool } from '@/lib/tools';
 import { WatchSearchGuide } from './watch-search-guide';
 import { getToolSearchContent, relatedTools } from '@/lib/tool-search-content';
-import { Link } from '@tanstack/react-router';
+import { SiteLink as Link } from '@/components/toolkit/site-link';
 
 export function ToolGuide({ tool }: { tool: Tool }) {
   const guide = getToolGuide(tool);

@@ -1,4 +1,5 @@
-import { Link, useRouter, useRouterState } from '@tanstack/react-router';
+import { useRouter, useRouterState } from '@tanstack/react-router';
+import { SiteLink as Link } from '@/components/toolkit/site-link';
 import { Youtube, ChevronDown, Menu, Facebook, Twitter, Mail, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';

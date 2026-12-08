@@ -1,4 +1,5 @@
-import { createFileRoute, Link, notFound } from '@tanstack/react-router';
+import { createFileRoute, notFound } from '@tanstack/react-router';
+import { SiteLink as Link } from '@/components/toolkit/site-link';
 import { ArrowRight, Calendar, Clock } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SiteShell } from '@/components/toolkit/site-shell';

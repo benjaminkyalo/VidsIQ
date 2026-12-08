@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { validateToolInput } from '@/lib/tool-engine';
 import { allTools } from '@/lib/tools';
+import { downloadDestination } from '@/lib/download-destination';
 import { loadToolWorkspace, warmToolWorkspace } from '@/components/toolkit/workspace-loader';
 const ToolWorkspace = lazy(loadToolWorkspace);
 export function ToolAction({ initialTool, initialInput = '' }: { initialTool: string; initialInput?: string }) {
@@ -16,6 +17,8 @@ export function ToolAction({ initialTool, initialInput = '' }: { initialTool: st
   useEffect(() => { const w = window as Window & { requestIdleCallback?: (cb: () => void) => number }; if (w.requestIdleCallback) w.requestIdleCallback(warmToolWorkspace); else setTimeout(warmToolWorkspace, 1500); }, []);
   const { submitted, submit: submitInput } = useToolSubmission(tool, url);
   const input = useRef<HTMLInputElement>(null);
+  const destination = downloadDestination(tool);
+  useEffect(() => { if (destination) window.location.replace(destination); }, [destination]);
 
   function submit(e: React.FormEvent) {
     e.preventDefault();

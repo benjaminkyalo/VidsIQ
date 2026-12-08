@@ -1,4 +1,4 @@
-import { Link } from '@tanstack/react-router';
+import { SiteLink as Link } from '@/components/toolkit/site-link';
 import type { BlogTextPart } from '@/lib/blog-links';
 import { toolSlug } from '@/lib/tools';
 

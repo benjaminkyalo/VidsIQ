@@ -1,4 +1,4 @@
-import { Link } from '@tanstack/react-router';
+import { SiteLink as Link } from '@/components/toolkit/site-link';
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
