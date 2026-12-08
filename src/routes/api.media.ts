@@ -4,6 +4,20 @@ const ALLOWED=[/^co\.otomir23\.me$/,/^api\.cobalt\.liubquanti\.click$/,/^[a-z0-9
 export const Route=createFileRoute('/api/media')({server:{handlers:{GET:async({request})=>{
  const params=new URL(request.url).searchParams;
  const ticket=params.get('job');
+ if(ticket?.startsWith('rapid:')){
+  const {rapidApiJob,rapidApiFile}=await import('@/lib/rapidapi-service');
+  if(!rapidApiJob.safeParse(ticket).success)return new Response('Invalid conversion ticket',{status:400});
+  try{
+   const file=await rapidApiFile(ticket);
+   const r=await fetch(file.url,{signal:AbortSignal.any([request.signal,AbortSignal.timeout(300000)]),redirect:'follow'});
+   if(!r.ok||!r.body)return new Response('Converted file unavailable or expired',{status:502});
+   const upstreamType=r.headers.get('content-type')??'';
+   if(!/^(audio\/mpeg|audio\/mp3|application\/octet-stream)(;|$)/i.test(upstreamType))return new Response('Invalid converted file',{status:502});
+   const headers=new Headers({'Content-Type':'audio/mpeg','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});
+   const length=r.headers.get('content-length')??(file.size?String(file.size):'');if(length)headers.set('Estimated-Content-Length',length);
+   return new Response(r.body,{headers});
+  }catch{return new Response('Conversion service unavailable',{status:502});}
+ }
  if(ticket?.startsWith('apify:')){
   const {apifyJob,apifyFileUrl}=await import('@/lib/apify-service');
   if(!apifyJob.safeParse(ticket).success)return new Response('Invalid conversion ticket',{status:400});
