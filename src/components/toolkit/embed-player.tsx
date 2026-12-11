@@ -3,7 +3,7 @@ import { Captions, CaptionsOff, Gauge, Film, Maximize, Play, RotateCcw } from 'l
 import { Button } from '@/components/ui/button';
 import { captionCommands, playbackError, PLAYER_ORIGIN } from '@/lib/player-controls';
 const RATES=[0.5,0.75,1,1.25,1.5,1.75,2];
-export function EmbedPlayer({id,offset}:{id:string;offset:number}){
+export function EmbedPlayer({id,offset,revealOnOpen=false}:{id:string;offset:number;revealOnOpen?:boolean}){
   const [theater,setTheater]=useState(false);
   const [ccOn,setCcOn]=useState(true);
   const [rate,setRate]=useState(1);
@@ -17,6 +17,13 @@ export function EmbedPlayer({id,offset}:{id:string;offset:number}){
   const post=(func:string,args:unknown[] =[])=>{try{frame.current?.contentWindow?.postMessage(JSON.stringify({event:'command',func,args}),PLAYER_ORIGIN);}catch{/* player not ready yet */}};
   const listen=()=>frame.current?.contentWindow?.postMessage(JSON.stringify({event:'listening',id:'vidsiq-player',channel:'widget'}),PLAYER_ORIGIN);
   useEffect(()=>setOrigin(window.location.origin),[]);
+  useEffect(()=>{
+    if(!revealOnOpen)return;
+    const active=document.activeElement;
+    if(active instanceof HTMLInputElement&&active.closest('#tool-action'))active.blur();
+    const animation=window.requestAnimationFrame(()=>frame.current?.scrollIntoView({behavior:'instant',block:'center',inline:'nearest'}));
+    return()=>window.cancelAnimationFrame(animation);
+  },[id,revealOnOpen]);
   useEffect(()=>{
     setError('');setReady(false);setRate(1);setCcOn(true);setMenu(false);
     const receive=(event:MessageEvent)=>{

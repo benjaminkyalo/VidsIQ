@@ -50,6 +50,7 @@ VidsIQ (https://vidsiq.com) provides free, no-signup YouTube utilities for creat
 
 ## Guides
 
+- [Top 10 YouTube Creator Searches & Questions](/blogs/top-10-youtube-creator-questions-december-2026): Comprehensive Answers & Actionable Guidance • Early December 2026. Supplied Gemini-suggested briefing covering thumbnails, monetization, Shorts, AI tools, seasonal keywords, Recap and creator earnings.
 - [What the World Searches About YouTube in 2026](/blogs/what-the-world-searches-about-youtube-2026): Complete supplied report with 100 worldwide search estimates from February 2026, dated channel rankings, methodology, FAQs and sources; not live rankings or independently measured VidsIQ data.
 - [How to Get a Transcript of a YouTube Video (and Use It With AI)](/blogs/how-to-get-a-transcript-of-a-youtube-video): Three free ways to copy or download a YouTube transcript and use it with AI assistants.
 - [How to Get Monetized on YouTube in 2026](/blogs/how-to-get-monetized-on-youtube): YouTube Partner Program thresholds for subscribers, watch hours, and Shorts views.

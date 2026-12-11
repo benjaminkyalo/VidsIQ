@@ -12,16 +12,18 @@ export const blogTextLinks: { phrase: string; destination: BlogDestination }[] =
 ];
 
 export const relatedBlogSlugs: Record<string, string[]> = {
+  'top-10-youtube-creator-questions-december-2026': ['how-to-get-monetized-on-youtube', 'youtube-titles-and-descriptions-that-get-clicks', 'how-much-do-youtubers-earn'],
   'what-the-world-searches-about-youtube-2026': ['how-to-rank-youtube-videos-in-search', 'youtube-tags-and-hashtags-that-help', 'how-to-get-a-transcript-of-a-youtube-video'],
   'how-to-get-a-transcript-of-a-youtube-video': ['how-to-rank-youtube-videos-in-search', 'youtube-titles-and-descriptions-that-get-clicks', 'what-the-world-searches-about-youtube-2026'],
-  'how-to-get-monetized-on-youtube': ['how-much-do-youtubers-earn', 'how-to-rank-youtube-videos-in-search', 'what-the-world-searches-about-youtube-2026'],
+  'how-to-get-monetized-on-youtube': ['how-much-do-youtubers-earn', 'how-to-rank-youtube-videos-in-search', 'top-10-youtube-creator-questions-december-2026'],
   'how-to-rank-youtube-videos-in-search': ['youtube-titles-and-descriptions-that-get-clicks', 'youtube-tags-and-hashtags-that-help', 'how-to-get-a-transcript-of-a-youtube-video'],
-  'youtube-titles-and-descriptions-that-get-clicks': ['how-to-rank-youtube-videos-in-search', 'youtube-tags-and-hashtags-that-help', 'how-to-get-a-transcript-of-a-youtube-video'],
+  'youtube-titles-and-descriptions-that-get-clicks': ['how-to-rank-youtube-videos-in-search', 'youtube-tags-and-hashtags-that-help', 'top-10-youtube-creator-questions-december-2026'],
   'youtube-tags-and-hashtags-that-help': ['how-to-rank-youtube-videos-in-search', 'youtube-titles-and-descriptions-that-get-clicks', 'what-the-world-searches-about-youtube-2026'],
-  'how-much-do-youtubers-earn': ['how-to-get-monetized-on-youtube', 'how-to-rank-youtube-videos-in-search', 'what-the-world-searches-about-youtube-2026'],
+  'how-much-do-youtubers-earn': ['how-to-get-monetized-on-youtube', 'how-to-rank-youtube-videos-in-search', 'top-10-youtube-creator-questions-december-2026'],
 };
 
 export const relatedBlogTools: Record<string, string[]> = {
+  'top-10-youtube-creator-questions-december-2026': ['Thumbnail Downloader', 'Monetization Checker', 'Title Generator'],
   'what-the-world-searches-about-youtube-2026': ['Keyword Finder', 'SEO Score Checker', 'Live Subscriber Count'],
   'how-to-get-a-transcript-of-a-youtube-video': ['Transcript Generator', 'Subtitle Downloader', 'Video Summarizer'],
   'how-to-get-monetized-on-youtube': ['Monetization Checker', 'Watch Time Calculator', 'Money Calculator'],

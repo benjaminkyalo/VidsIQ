@@ -1,5 +1,6 @@
 import { youtubeSearchReport, type BlogBlock } from './youtube-search-report';
 import { blogEditorial, estimatedBlogReadTime } from './blog-editorial';
+import { creatorSearchQuestions } from './creator-search-questions';
 
 /**
  * BLOG POSTS — edit this list to add, remove or change articles (newest first).
@@ -22,6 +23,7 @@ export type BlogPost = {
 };
 
 const originalBlogPosts: BlogPost[] = [
+  { slug: 'top-10-youtube-creator-questions-december-2026', title: 'Top 10 YouTube Creator Searches & Questions', excerpt: 'Comprehensive Answers & Actionable Guidance • Early December 2026', category: 'Creator Guides', date: 'Dec 11, 2026', isoDate: '2026-12-11', modifiedDate: 'Dec 11, 2026', isoModifiedDate: '2026-12-11', author: 'VidsIQ', readTime: estimatedBlogReadTime(creatorSearchQuestions.reduce((total, block) => total + (block.type === 'heading' || block.type === 'paragraph' ? block.text : block.type === 'list' ? block.items.join(' ') : block.type === 'table' ? [block.caption, ...block.headers, ...block.rows.flat()].join(' ') : block.type === 'faq' ? `${block.question} ${block.answer}` : block.label).split(/\s+/).length, 0)), image: 'creatorQuestions', tool: 'Title Generator', sections: [], blocks: creatorSearchQuestions },
   { slug: 'what-the-world-searches-about-youtube-2026', title: 'What the World Searches About YouTube in 2026', excerpt: 'Explore the top 100 YouTube searches worldwide, creator and channel rankings, search categories, a keyword playbook, FAQs and glossary—with dated estimates and sources.', category: 'Research', date: 'Dec 1, 2026', isoDate: '2026-12-01', readTime: `${Math.max(1, Math.ceil(youtubeSearchReport.reduce((total, block) => total + (block.type === 'heading' || block.type === 'paragraph' ? block.text : block.type === 'list' ? block.items.join(' ') : block.type === 'table' ? [block.caption, ...block.headers, ...block.rows.flat()].join(' ') : block.type === 'faq' ? `${block.question} ${block.answer}` : block.label).split(/\s+/).length, 0) / 200))} min read`, image: 'rank', tool: 'SEO Score Checker', sections: [], blocks: youtubeSearchReport },
   { slug: 'how-to-get-a-transcript-of-a-youtube-video', title: 'How to Get a Transcript of a YouTube Video (and Use It With AI)', excerpt: 'Three free ways to get a YouTube transcript — on YouTube, on your phone, or as copyable text — plus how to use it with ChatGPT, Claude or Gemini.', category: 'Guides', date: 'Nov 19, 2026', isoDate: '2026-11-19', readTime: '6 min read', image: 'transcript', tool: 'Transcript Generator', sections: [
     { h: 'What a YouTube transcript is', p: 'A transcript is the spoken words of a video written out as text, usually with timestamps. YouTube builds it from the video’s captions — either captions the creator uploaded or automatic captions YouTube generated. If a video has no captions at all, there is no transcript to retrieve.' },

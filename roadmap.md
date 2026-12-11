@@ -1,3 +1,17 @@
+# Next creator questions blog
+- [x] Restored the supplied PDF wording, ten headings, labels, bullet points and four-row table; removed added commentary, quick answer and sources. Preserved the blog address, layout and related links. Six focused tests and browser article checks pass; not deployed.
+- [x] Add all ten topics from the supplied Gemini-suggested December 2026 PDF, including all advice, keyword examples, RPM ranges and its four-row table with adjacent accuracy notes. Added eight official sources, responsive cover, reciprocal related-guide links, tool links, search metadata, sitemap and llms discovery. Nine focused tests pass; initial HTML and 1280/390/320px navigation/layout verified, 11 internal destinations and eight sources return 200. Other sections untouched; not deployed.
+
+# Watch video visibility
+- [x] Bring YouTube Without Ads videos into view automatically after pasted-link submission on dedicated and homepage forms; unchanged layout/autoplay and other tools. Six focused tests pass; first and replacement videos fully visible at 1280/691/390px and on homepage. YouTube bot verification blocks actual playback in this browser; not deployed.
+
+# Full PDF blog report
+- [x] Apply approved blog review corrections: exact citations (DemandSage automated verification explicitly limited), optimized distinct research cover, organizational attribution and actual December 1 update dates, early research answer, smaller phone heading, directory entry and qualified advice. Eight tests, all seven article metadata checks, report completeness, 320/390/693/1280px layouts and navigation pass; other sections untouched, not deployed. Homepage metadata scanner remains stale; current blog metadata verified directly.
+- [x] Improve blog-only internal linking with contextual links, three relevant guides and three tools per article; all 25 destinations return 200, tool/article navigation and 320/693px presentation pass, seven focused tests and the preview build pass. Other review corrections await approval; no deployment performed.
+- [x] Include all report sections, 16 tables, 100 ranked keywords, 11 FAQs, 16 glossary entries, and nine sources in one linked blog article; all numeric table values match the PDF, regional scope stays explicit, and estimates are dated and attributed.
+- [x] Verify article discovery and sitemap inclusion, complete initial HTML, unique metadata for seven articles, contents jumps, FAQs, related links, horizontal table scrolling, and 320/390/693px presentation; no other site sections changed.
+- [x] Explain recommendation criteria and apply a blog-only trust/readability pass: sourced quick answers, practical examples, official references, corrected claims, and calculated reading times; all 87 tests pass, no browser errors, no search or AI-inclusion guarantees. Live deployment remains the owner’s next step.
+
 # Breadcrumb address correction
 - [x] Correct only breadcrumb identifiers across tools, information pages and articles; verified all 83 public pages, 164 absolute identifiers on 79 breadcrumb-bearing pages, preserved metadata, and eight focused checks. Live VPS deployment remains the owner's next step.
 
