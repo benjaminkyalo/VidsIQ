@@ -1,0 +1,68 @@
+# VidsIQ
+
+> Free browser-based YouTube creator tools for public channel research, SEO metadata audits, transcripts, thumbnail inspection, earnings estimates, and permitted downloads.
+
+VidsIQ (https://vidsiq.com) provides free, no-signup YouTube utilities for creators, marketers, and researchers worldwide. Channel and video counts come from public YouTube records at the time of lookup; monetization status, SEO scores, and earnings figures are clearly labeled estimates rather than private YouTube Studio analytics. Download tools are intended only for content the user owns or has permission to save.
+
+## Core Pages
+
+- [Home & All Tools](/): Main VidsIQ workspace with instant URL lookup and access to all creator tools.
+- [YouTube SEO Hub](/youtube-seo): Guide and tool hub covering video and channel SEO checks, thumbnails, titles, tags, transcripts, monetization, and Shorts workflows.
+- [Creator Guides & Blog](/blogs): Step-by-step tutorials on transcripts, monetization requirements, YouTube search optimization, titles, tags, and earnings models.
+- [About VidsIQ](/about): Overview of how VidsIQ sources public data, estimate limits, and responsible use.
+
+## Popular Tools
+
+- [Monetization Checker](/tools/monetization-checker): Review public subscriber totals, channel history, and estimated earnings ranges (monetization status is inferred, not verified).
+- [Transcript Generator](/tools/transcript-generator): Extract full timestamped transcripts from captioned YouTube videos, search text, and download as TXT or SRT.
+- [Thumbnail Downloader](/tools/thumbnail-downloader): Inspect and save a video's available thumbnail images in multiple resolutions.
+- [YouTube Without Ads](/tools/youtube-without-ads): Distraction-free embedded YouTube player with captions, playback speed, theater, and fullscreen controls (YouTube controls ad serving).
+- [YouTube to MP3](/tools/youtube-to-mp3): Convert permitted YouTube videos into 128, 192, or 320 kbps MP3 audio in the browser.
+- [YouTube to MP4](/tools/youtube-to-mp4): Save permitted YouTube videos as MP4 in 1080p, 720p, 480p, or 360p.
+- [YouTube Shorts Downloader](/tools/youtube-shorts-downloader): Save permitted YouTube Shorts as MP4 with selectable quality.
+- [Video Summarizer](/tools/video-summarizer): Generate an AI summary (TL;DR, key points, and main takeaway) from accessible video captions.
+
+## SEO, Metadata & Channel Research
+
+- [SEO Score Checker](/tools/seo-score-checker): Audit a video's title, description, and tags against a metadata checklist.
+- [Title Generator](/tools/title-generator): Draft ten AI-written YouTube title ideas in varied styles under 70 characters.
+- [Description Generator](/tools/description-generator): Draft a structured video description with hook, chapters, call to subscribe, and hashtags.
+- [Tag Extractor](/tools/tag-extractor): Copy published tags from a public YouTube video as a comma-separated list.
+- [Tag Generator](/tools/tag-generator): Generate relevant video tag ideas from a topic or video link.
+- [Hashtag Generator](/tools/hashtag-generator): Turn topic keywords into YouTube and Shorts hashtag suggestions.
+- [Keyword Finder](/tools/keyword-finder): Extract candidate keywords from a video's title, description, and public tags.
+- [Channel ID Finder](/tools/channel-id-finder): Resolve any YouTube channel URL or @handle to its permanent UC channel ID.
+- [Metadata Viewer](/tools/metadata-viewer): Inspect public video and channel identifiers, titles, descriptions, dates, and counts in one view.
+- [Shadowban Detector](/tools/shadowban-detector): Check whether a YouTube channel is publicly discoverable in search.
+- [Live Subscriber Count](/tools/live-subscriber-count): Monitor a channel's public subscriber count with manual refresh.
+- [Like Counter](/tools/like-counter): Check a video's public like total and refresh on demand.
+- [Money Calculator](/tools/money-calculator): Model estimated YouTube ad earnings from views and a chosen RPM.
+- [Views to Money](/tools/views-to-money): Translate a view count into an illustrative earnings scenario using adjustable RPM.
+- [Watch Time Calculator](/tools/watch-time-calculator): Convert views and average watch duration into estimated hours toward a 4,000-hour goal.
+
+## Captions, Images & Audio Utilities
+
+- [Subtitle Downloader](/tools/subtitle-downloader): Export available YouTube caption tracks as SRT, VTT, or plain text.
+- [Thumbnail Viewer](/tools/thumbnail-viewer): Compare available thumbnail sizes for any public video before saving.
+- [Profile Downloader](/tools/profile-downloader): Retrieve and save a channel's public profile image.
+- [Shorts to MP3](/tools/shorts-to-mp3): Extract MP3 audio from a permitted YouTube Short.
+- [Playlist Downloader](/tools/playlist-downloader): Select videos from a public playlist to prepare MP3 or MP4 downloads.
+
+## Guides
+
+- [Top 10 YouTube Creator Searches & Questions](/blogs/top-10-youtube-creator-questions-december-2026): Comprehensive Answers & Actionable Guidance • Early December 2026. Supplied Gemini-suggested briefing covering thumbnails, monetization, Shorts, AI tools, seasonal keywords, Recap and creator earnings.
+- [What the World Searches About YouTube in 2026](/blogs/what-the-world-searches-about-youtube-2026): Complete supplied report with 100 worldwide search estimates from February 2026, dated channel rankings, methodology, FAQs and sources; not live rankings or independently measured VidsIQ data.
+- [How to Get a Transcript of a YouTube Video (and Use It With AI)](/blogs/how-to-get-a-transcript-of-a-youtube-video): Three free ways to copy or download a YouTube transcript and use it with AI assistants.
+- [How to Get Monetized on YouTube in 2026](/blogs/how-to-get-monetized-on-youtube): YouTube Partner Program thresholds for subscribers, watch hours, and Shorts views.
+- [How to Rank YouTube Videos in Search](/blogs/how-to-rank-youtube-videos-in-search): Practical workflow for keyword placement, chapters, captions, and metadata review.
+- [Write Titles and Descriptions That Get Clicks](/blogs/youtube-titles-and-descriptions-that-get-clicks): Title length, opening description lines, and clear viewer expectations.
+- [Tags and Hashtags That Still Help](/blogs/youtube-tags-and-hashtags-that-help): How tags and hashtags support topic clarity and discovery.
+- [How Much Do YouTubers Earn?](/blogs/how-much-do-youtubers-earn): How audience, niche, and watch time shape realistic RPM scenarios.
+
+## Optional
+
+- [Contact Support](/contact): Troubleshooting tips and how to report an issue or suggest a feature.
+- [Write for Us](/write-for-us): Guidelines for contributing creator guides and research articles.
+- [Privacy Policy](/privacy): How VidsIQ handles requests, temporary files, and site analytics.
+- [Terms and Conditions](/terms): Permitted use, content rights, and service limits.
+- [XML Sitemap](/sitemap.xml): Complete list of all public VidsIQ pages and tools.
