@@ -1,4 +1,5 @@
 # Next creator questions blog
+- [x] Sync every finished change to the GitHub `lovable-site` branch in the same turn without being asked; the owner handles live VPS deployment. Branch advanced with the creator questions guide, player reveal and MP3 key check; all 239 repository files match the local committed state.
 - [x] Restored the supplied PDF wording, ten headings, labels, bullet points and four-row table; removed added commentary, quick answer and sources. Preserved the blog address, layout and related links. Six focused tests and browser article checks pass; not deployed.
 - [x] Add all ten topics from the supplied Gemini-suggested December 2026 PDF, including all advice, keyword examples, RPM ranges and its four-row table with adjacent accuracy notes. Added eight official sources, responsive cover, reciprocal related-guide links, tool links, search metadata, sitemap and llms discovery. Nine focused tests pass; initial HTML and 1280/390/320px navigation/layout verified, 11 internal destinations and eight sources return 200. Other sections untouched; not deployed.
 
