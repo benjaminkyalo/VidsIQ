@@ -63,10 +63,10 @@ export const Route = createFileRoute('/youtube-seo')({
     meta: [
       { title: TITLE }, { name: 'description', content: DESC },
       { property: 'og:title', content: TITLE }, { property: 'og:description', content: DESC },
-      { property: 'og:type', content: 'article' }, { property: 'og:url', content: '/youtube-seo' },
+      { property: 'og:type', content: 'article' }, { property: 'og:url', content: breadcrumbUrl('/youtube-seo') },
       { name: 'twitter:card', content: 'summary' },
     ],
-    links: [{ rel: 'canonical', href: '/youtube-seo' }],
+    links: [{ rel: 'canonical', href: breadcrumbUrl('/youtube-seo') }],
     scripts: [{
       type: 'application/ld+json',
       children: JSON.stringify({

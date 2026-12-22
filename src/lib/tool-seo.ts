@@ -87,13 +87,13 @@ export function toolSearchHead(tool: Pick<Tool, 'name' | 'description'>) {
       { name: 'robots', content: 'index, follow' },
       { property: 'og:title', content: identity.title },
       { property: 'og:description', content: identity.description },
-      { property: 'og:url', content: identity.path },
+      { property: 'og:url', content: breadcrumbUrl(identity.path) },
       { property: 'og:type', content: 'website' },
       { name: 'twitter:card', content: 'summary' },
       { name: 'twitter:title', content: identity.title },
       { name: 'twitter:description', content: identity.description },
     ],
-    links: [{ rel: 'canonical', href: identity.path }],
+    links: [{ rel: 'canonical', href: breadcrumbUrl(identity.path) }],
     scripts: [{
       type: 'application/ld+json',
       children: JSON.stringify({
@@ -101,9 +101,9 @@ export function toolSearchHead(tool: Pick<Tool, 'name' | 'description'>) {
         '@graph': [
           {
             '@type': 'WebApplication',
-            '@id': `${identity.path}#application`,
+            '@id': `${breadcrumbUrl(identity.path)}#application`,
             name: identity.name,
-            url: identity.path,
+            url: breadcrumbUrl(identity.path),
             description: identity.description,
             applicationCategory: 'MultimediaApplication',
             operatingSystem: 'Any',

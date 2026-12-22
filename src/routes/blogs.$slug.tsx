@@ -21,12 +21,12 @@ export const Route = createFileRoute('/blogs/$slug')({
       meta: [
         { title }, { name: 'description', content: p.excerpt },
         { property: 'og:title', content: title }, { property: 'og:description', content: p.excerpt },
-        { property: 'og:type', content: 'article' }, { property: 'og:url', content: path },
+        { property: 'og:type', content: 'article' }, { property: 'og:url', content: breadcrumbUrl(path) },
         { property: 'article:published_time', content: p.isoDate }, { property: 'article:section', content: p.category },
         ...(p.isoModifiedDate ? [{ property: 'article:modified_time', content: p.isoModifiedDate }] : []),
         { name: 'twitter:card', content: 'summary_large_image' }, { name: 'twitter:title', content: title }, { name: 'twitter:description', content: p.excerpt },
       ],
-      links: [{ rel: 'canonical', href: path }],
+      links: [{ rel: 'canonical', href: breadcrumbUrl(path) }],
       scripts: [{ type: 'application/ld+json', children: JSON.stringify({ '@context': 'https://schema.org', '@graph': [
         { '@type': 'BlogPosting', headline: p.title, description: p.excerpt, datePublished: p.isoDate, ...(p.isoModifiedDate ? { dateModified: p.isoModifiedDate } : {}), author: { '@type': 'Organization', name: p.author ?? 'VidsIQ', url: breadcrumbUrl('/about') }, articleSection: p.category, url: breadcrumbUrl(path), mainEntityOfPage: breadcrumbUrl(path), inLanguage: 'en', publisher: { '@type': 'Organization', name: 'VidsIQ', url: breadcrumbUrl('/') }, ...(p.blocks ? { about: [{ '@type': 'Thing', name: 'YouTube search trends' }, { '@type': 'Thing', name: 'YouTube keyword research' }] } : {}) },
         { '@type': 'BreadcrumbList', itemListElement: [

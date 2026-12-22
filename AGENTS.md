@@ -31,7 +31,7 @@ use the editor.
 
 ## Application structure
 - Store rich blog reports as typed blocks; render semantic HTML for crawling.
-- Resolve breadcrumb identifiers through the shared browser-safe production URL helper so prerendered tool, information, and article pages emit absolute addresses without changing canonicals.
+- Resolve breadcrumb, canonical and og:url addresses through the shared browser-safe production URL helper so prerendered pages emit full self-referencing addresses.
 - Run dedicated media conversion only in the isolated VPS service; website handlers call its authenticated job API and proxy validated ticket files, never spawn processes or silently fall back when configured.
 - Keep the creator tool catalog in a browser-safe shared module and use the shared site shell for content routes, so tool names and navigation remain consistent.
 - Tool selection must not fabricate analytics or download progress; unconnected tools show an explicit unavailable state, while browser-safe thumbnail and link utilities can resolve public video IDs.
@@ -40,7 +40,7 @@ use the editor.
 
 - Derive report averages and earnings scenarios in the tested shared engine using elapsed channel age; never infer actual monetization or current revenue from lifetime totals.
 - Every catalog tool has its own page at /tools/<slug> (slug derived by toolSlug in the shared catalog) reusing the shared ToolAction form, so each tool is indexable and linkable.
-- Derive each tool's search identity, self-canonical, and WebApplication metadata in the browser-safe shared SEO module, so crawlers identify tools individually without hardcoded deployment hosts.
+- Derive each tool's search identity, self-canonical, and WebApplication metadata in the browser-safe shared SEO module.
 - Cache only successful public upstream YouTube JSON with bounded request coalescing and short freshness windows; never cache sessions or expiring media links, to reduce quota use without leaking private data.
 - Warm the shared workspace chunk on form interaction and reuse query results across tool submissions; explicit refresh invalidates browser results while upstream counts retain a short freshness window.
 - Share submission state through useToolSubmission; isolate player, media, and copy/export controls, coalesce AI drafts with Query, and bound media waits; consume AI streams without timer cancellation to avoid discarding billed work.
@@ -62,3 +62,4 @@ use the editor.
 - Keep watch-page search guidance in initial HTML via the shared ToolGuide and its dedicated guide module, with tool-specific search identity overrides; preserve playback behavior when improving discoverability.
 - Keep task-specific search guidance and related-tool choices in the browser-safe search-content catalog; render it in initial HTML and derive title intent from it to avoid generic cross-page filler without changing tool workflows.
 - Server function auth uses the local optionalSupabaseAuth middleware, never the generated attacher, because self-hosted builds lack browser backend settings and must not fail every tool request.
+- The server entry 301s trailing slashes and near-miss addresses (permanent-redirects); unknown addresses stay 404.

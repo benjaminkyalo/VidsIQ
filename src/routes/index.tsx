@@ -27,10 +27,10 @@ export const Route = createFileRoute('/')({
    { name: 'description', content: 'Free online YouTube downloader: convert YouTube to MP3 or MP4 (HD), check channel monetization, and watch without ads. Fast, free, no signup.' },
    { property: 'og:title', content: 'Free YouTube Downloader – MP3 & MP4 Online + Monetization Checker | VidsIQ' },
    { property: 'og:description', content: 'Free online YouTube downloader: convert YouTube to MP3 or MP4 (HD), check channel monetization, and watch without ads. Fast, free, no signup.' },
-   { property: 'og:url', content: '/' },
+   { property: 'og:url', content: 'https://vidsiq.com/' },
    { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' },
   ],
-  links: [{ rel: 'canonical', href: '/' }],
+  links: [{ rel: 'canonical', href: 'https://vidsiq.com/' }],
   scripts: [{
    type: 'application/ld+json',
    children: JSON.stringify({

@@ -39,3 +39,17 @@ describe('individual search destinations', () => {
     }
   });
 });
+
+describe('sitemap page identity', () => {
+  it('gives every tool a unique title, description and full self-referencing canonical', async () => {
+    const { toolSearchHead } = await import('./tool-seo');
+    const heads = allTools.map(tool => ({ tool, head: toolSearchHead(tool) }));
+    const titles = heads.map(({ head }) => head.meta.find(m => 'title' in m)?.title);
+    const descriptions = heads.map(({ head }) => head.meta.find(m => 'name' in m && m.name === 'description')?.content);
+    expect(new Set(titles).size).toBe(allTools.length);
+    expect(new Set(descriptions).size).toBe(allTools.length);
+    for (const { tool, head } of heads) {
+      expect(head.links).toEqual([{ rel: 'canonical', href: `https://vidsiq.com/tools/${toolSlug(tool.name)}` }]);
+    }
+  });
+});
