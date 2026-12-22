@@ -106,6 +106,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "google-site-verification", content: "M3ZzTNc5bfGYF7JCeqVOgvfc_7SYT1N_8KZwMMbxr5Y" },
       { title: "VidsIQ – Free YouTube Creator Tools" },
       { name: "description", content: "Free YouTube tools: check monetization eligibility, audit public channel data, generate metadata, and save permitted assets." },
       { name: "application-name", content: "VidsIQ" },
