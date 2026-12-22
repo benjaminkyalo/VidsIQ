@@ -60,6 +60,10 @@ function Article() {
     <p>{p.excerpt}</p>
     {!p.blocks && p.answer && <section className="my-6 border-y border-border py-5"><h2 className="!mt-0">Quick answer</h2><p className="!mb-0">{p.answer}</p></section>}
     {p.blocks ? <BlogReportBody blocks={p.blocks} slug={p.slug} /> : linkedSections.map(s => <section key={s.h}><h2>{s.h}</h2><p><BlogLinkedText parts={s.parts} /></p></section>)}
+    {p.slug === 'how-to-get-a-transcript-of-a-youtube-video' && <section>
+      <h2>Need an audio or video file instead of a transcript?</h2>
+      <p>A transcript is written text, not an MP3 audio file or MP4 video. For a video you own or have permission to download, <a href="https://mp3fox.net/" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">MP3Fox</a> offers a separate YouTube-to-MP3 and MP4 conversion service. Check its current availability and limits before using it; downloading a file does not create a transcript.</p>
+    </section>}
     {p.sources && <section className="mt-8 border-t border-border pt-5"><h2>Sources and further reading</h2>
       <ul className="space-y-3">{p.sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">{source.label}</a></li>)}</ul>
       <p className="mt-4">Platform rules and menus can change. Follow the linked official guidance for current details; examples here are not promises of views or earnings.</p>
